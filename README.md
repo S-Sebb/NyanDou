@@ -152,3 +152,7 @@ ssh SebOracle sudo certbot renew --cert-name dou.love765.me --dry-run --run-depl
 ```
 
 只发布最新应用内容时，运行 `bash deploy/deploy.sh` 即可；无需重新申请证书。同 Wi-Fi 本地访问和 SSH 私有预览仍保留。
+
+## 许可证
+
+本项目代码采用 [Apache-2.0](LICENSE) 许可证。MARD 色卡数据（`src/mard.ts`、`public/third-party-notices.txt`）保留其原有的 MIT 许可证。

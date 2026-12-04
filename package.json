@@ -1,5 +1,6 @@
 {
   "name": "nyandou",
+  "license": "Apache-2.0",
   "private": true,
   "type": "module",
   "engines": { "node": ">=22.12.0" },
